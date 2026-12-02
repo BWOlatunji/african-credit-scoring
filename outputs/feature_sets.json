@@ -1,16 +1,4 @@
 {
-  "competition": [
-    "log_amount_lcu",
-    "markup",
-    "duration",
-    "is_new",
-    "lender_share",
-    "lender_id",
-    "loan_type",
-    "daily_rate",
-    "markup_high",
-    "markup_excess"
-  ],
   "production": [
     "log_amount_lcu",
     "duration",

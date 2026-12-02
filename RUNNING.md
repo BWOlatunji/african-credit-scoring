@@ -25,7 +25,7 @@ in the `.venv`; the API loads `artifacts/` either straight from the folder (A) o
 | Git for Windows | Both | `git --version` | Includes Git Bash; PowerShell works too |
 | Microsoft Visual C++ Redistributable (x64) | Option A | Present on most PCs | LightGBM needs it on Windows; install it if `import lightgbm` fails |
 | Docker Desktop with the WSL 2 backend | Option B | `docker version` shows a Client and a Server | Start Docker Desktop before any `docker` command |
-| `Train.csv`, `Test.csv`, `SampleSubmission.csv` | Training, notebooks, parity tests | Files in the project root | From the Zindi competition page; kept out of git |
+| `Train.csv`, `Test.csv` | Training, notebooks, parity tests | Files in the project root | From the Zindi competition page; kept out of git |
 | About 2 GB free disk | Both | | Packages about 600 MB; the Docker image about 1 GB |
 
 All commands run from the project root. If the folder path contains spaces, put it in quotes:
@@ -64,7 +64,7 @@ pip install -r requirements.txt -r requirements-dev.txt
 the API alone, `pip install -r requirements-prod.txt` is enough.
 
 **4. Reproduce the research outputs (optional).** Only needed if `outputs/` is missing or you changed the research
-code. Notebook 04 takes 35-45 minutes, notebook 05 about 2.
+code. Notebook 04 takes about 20 minutes, notebook 05 about 2.
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 04_modelling.ipynb

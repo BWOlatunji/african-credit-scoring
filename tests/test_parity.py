@@ -26,7 +26,7 @@ def data():
     return train, test, pooled, feats, history_index(pooled)
 
 
-def test_artifacts_match_module4_settings(pipeline):
+def test_artifacts_match_notebook04_settings(pipeline):
     settings = json.loads((ROOT / 'outputs' / 'model_settings.json').read_text())['production']
     assert pipeline.features == settings['features']
     for k, v in settings['params'].items():
@@ -58,7 +58,7 @@ def test_pd_parity_on_every_test_loan(pipeline, data):
     np.testing.assert_allclose(ours, ref['pd_p1'].values, rtol=0, atol=1e-12)
 
 
-def test_bands_match_module5(pipeline, data):
+def test_bands_match_notebook05(pipeline, data):
     path = ROOT / 'outputs' / 'scores_test_banded.csv'
     if not path.exists():
         pytest.skip('run 05_scorecard.ipynb first')

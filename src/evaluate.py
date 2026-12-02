@@ -3,14 +3,14 @@
 Usage:
     from evaluate import Evaluator, log_experiment
     ev = Evaluator(train, test, feats, folds)
-    result = ev.run("R1 baseline + pricing", cols)                       # full protocol (reportable)
+    result = ev.run("P1 production: label-free history", cols)        # full protocol (reportable)
     result = ev.run("tuning candidate", cols, schemes=('B',),
                     protocol='v2-screen-B')                              # fast screening (never reported)
 
 Protocol versions written to the experiment log:
-    v1           original evaluator (src/evaluate_v1.py), threshold chosen on other folds' OOF
-    v2-nested    this file, all schemes B-E: the only numbers to report
-    v2-screen-B  this file, scheme B only: for ranking candidates during tuning
+    v1-notebook02  notebook 02's inline tools, threshold chosen on other folds' OOF (not fully nested)
+    v2-nested      this file, all schemes B-E: the only numbers to report
+    v2-screen-B    this file, scheme B only: for ranking candidates during tuning
 
 Scheme B/C/D F1 values use nested cross-fitting for threshold selection:
 the outer validation fold is excluded from both threshold calibration and

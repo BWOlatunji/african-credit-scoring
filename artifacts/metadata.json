@@ -1,8 +1,8 @@
 {
   "model_name": "P1 production (LightGBM)",
-  "model_version": "p1-20261124-20d43743",
+  "model_version": "p1-20261202-20d43743",
   "package_version": "1.0.0",
-  "trained_at_utc": "2026-11-24T19:38:57+00:00",
+  "trained_at_utc": "2026-12-02T20:05:31+00:00",
   "features": [
     "log_amount_lcu",
     "duration",
@@ -111,7 +111,7 @@
   },
   "validation": {
     "scheme_B_oof_roc_auc": 0.8715994240811563,
-    "scheme_B_oof_mean_pd": 0.018241511097502015,
+    "scheme_B_oof_mean_pd": 0.018241511097502064,
     "actual_default_rate": 0.0183237684621435
   },
   "reference": {
@@ -227,8 +227,8 @@
   },
   "library_versions": {
     "lightgbm": "4.7.0",
-    "pandas": "3.0.5",
-    "numpy": "2.5.3",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4",
     "scikit-learn": "1.9.1"
   }
 }

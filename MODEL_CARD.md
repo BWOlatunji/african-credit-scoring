@@ -9,7 +9,8 @@ and risk band (A-E), and recommend a decision per band. Users: the asset manager
 with human review of bands D-E and of all overlays.
 
 **Out of scope:** automated decline without review; markets without local outcome data (Ghana is referred to manual
-review); pricing or provisioning without recalibration on recent outcomes; any use of the competition model (R1).
+review); pricing or provisioning without recalibration on recent outcomes; any model that uses fields derived from amounts
+to be repaid.
 
 ## Data
 68,654 labelled loan shares (Kenya only), disbursed Oct 2021-Nov 2024, 1.83% default. One row is one lender's share
@@ -43,8 +44,8 @@ LightGBM, 600 trees, learning rate 0.025, 7 leaves, at least 200 loans per leaf 
 1. **Ranking degrades on new products.** Forward AUC 0.596; within the post-2022 product mix, bands A-C are not
    distinguishable (6-7% default) and only D-E separate. Recalibration fixes the level, not the ranking.
 2. **Band C under-predicts outside the 7-day Type_1 product** (2.0% predicted vs 4.2% actual).
-3. **Ghana is unvalidated.** No labels; PSI of the band mix 3.7. Leaderboard probes suggest Ghana defaults at about
-   12.6-13.1% vs P1's mean PD of 12.4%: plausible level, unknown ranking. All Ghana applications are referred.
+3. **Ghana is unvalidated.** No labels, so neither the PD level nor the ranking can be checked there; PSI of the band
+   mix is 3.7 and most Ghana loans fall in bands D-E. All Ghana applications are referred.
 4. **Amounts are in local currency.** The model compares GHS with KES amounts; acceptable only because Ghana is
    referred. A currency-neutral amount is required before any Ghana automation.
 5. **Unseen lenders/products** are routed to review; the model treats their codes as missing.

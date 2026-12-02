@@ -1,4 +1,4 @@
-# Production scoring API: P1 model + Module 5 scorecard.
+# Production scoring API: P1 model + notebook 05 scorecard.
 # Build after `python -m credit_scoring.train` has written ./artifacts:
 #   docker build -t credit-scoring-api .
 #   docker run -p 8000:8000 credit-scoring-api
